@@ -1,0 +1,72 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  /*hace que la altura de línea (la distancia entre las líneas de texto) sea 1.6 veces el tamaño de la fuente*/
+}
+
+header {
+  background: #333;
+  color: #fff;
+  padding: 1rem;
+}
+
+header h1 {
+  margin: 0;
+}
+
+nav {
+  margin-top: 0.5rem;
+}
+
+nav a {
+  color: #fff;
+  margin-right: 1rem;
+  text-decoration: none;
+}
+
+.hero {
+  background: #eee;
+  padding: 2rem;
+  text-align: center;
+}
+
+#avatar {
+  float: left;
+  width: 200px;
+  height: 150px;
+  border-radius: 10px;
+  margin-right: 10px;
+}
+
+.section {
+  padding: 2rem;
+}
+
+.projects {
+  /*hacen que un contenedor (por ejemplo .projects) tenga un diseño flexible y en cuadrícula
+   * para acomodar sus elementos hijos.*/
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.project {
+  background: #f9f9f9;
+  padding: 1rem;
+  border: 1px solid #ddd;
+}
+
+#piePrincipal {
+  text-align: center;
+  padding: 1rem;
+  background: #333;
+  color: #fff;
+}
+
+#linkedin{
+  width: 25px;
+  height: 25px;
+}
